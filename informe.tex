@@ -1,0 +1,146 @@
+% GA-EXP-02 - FORM -- Aplicaciones Distribuidas (ISR-701)
+% Compilar: pdflatex informe.tex (dos veces)
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-tabla,es-noquoting]{babel}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[a4paper,top=2.5cm,bottom=2.5cm,left=2.5cm,right=2.2cm]{geometry}
+\usepackage[table]{xcolor}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{ragged2e}
+\usepackage{amsmath}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+\definecolor{uteqBlue}{HTML}{0E3F7E}
+\definecolor{uteqGray}{HTML}{F3F4F6}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\renewcommand{\arraystretch}{1.3}
+\newcolumntype{L}[1]{>{\RaggedRight\arraybackslash}p{#1}}
+\newcolumntype{C}[1]{>{\centering\arraybackslash}p{#1}}
+\newcolumntype{Y}{>{\RaggedRight\arraybackslash}X}
+\newcommand{\hdr}[1]{\textcolor{white}{\textbf{#1}}}
+\begin{document}
+\begin{center}
+ {\Large\bfseries\color{uteqBlue} Informe de coevaluación de exposiciones}\\[4pt]
+ {\large Aplicaciones Distribuidas (ISR-701) --- GA-EXP-02 - FORM}\\[4pt]
+ Evaluador: Roger Steven Garcia Sangoquiza\\
+ Equipo: GGHL (Computación paralela)\\
+ Fecha de la sesión: 03/12/2026
+\end{center}
+
+\textbf{Horario general de la sesión:} 08:00--09:30. Las tres exposiciones evaluadas duraron 30 minutos cada una y sumaron 90 minutos. Los horarios individuales indicados son estimados: se calcularon desde las 08:00, siguiendo el orden de las secciones y suponiendo exposiciones consecutivas, sin pausas. No corresponden a horas registradas durante la sesión. Los niveles son sugeridos según las anotaciones y los datos complementarios del evaluador, sin disponer de los descriptores detallados de la rúbrica.
+
+\section{Equipo CCEG --- Teorema CAP en aplicaciones distribuidas}
+
+\textbf{Fecha:} 03/12/2026 \quad \textbf{Inicio estimado:} 08:00 \quad \textbf{Fin estimado:} 08:30\\
+\textbf{Duración:} 30 min \quad \textbf{Tiempo asignado $T$:} 12 min
+
+\begin{tabularx}{\linewidth}{|C{0.9cm}|L{3.4cm}|C{1.1cm}|Y|}
+\hline
+\rowcolor{uteqBlue}\hdr{D} & \hdr{Dimensión (peso)} & \hdr{Nivel} & \hdr{Evidencia concreta observada} \\
+\hline
+D1 & Cumplimiento de la guía (10) & 2 & Se trabajó el teorema CAP con ejemplos del PFC. Coronel no expuso y el equipo utilizó 30 minutos, 18 más de lo asignado. \\
+\hline
+D2 & Fundamentación conceptual (20) & 3 & García relacionó los ejemplos del PFC con el teorema CAP. Emmanuel explicó la teoría que acompañaba su ejemplo de código. \\
+\hline
+D3 & Desarrollo técnico y demostración (15) & 3 & García presentó ejemplos aplicados al PFC. El ejemplo de Calderón fue más corto, mientras que Emmanuel explicó su código. No anoté resultados de pruebas de fallo. \\
+\hline
+D4 & Análisis crítico y recomendación (20) & 2 & Se intentó validar el teorema CAP con ejemplos del proyecto, pero en mis notas no quedó una comparación de alternativas ni una recomendación ante una partición. \\
+\hline
+D5 & Comunicación oral y visual (25) & 2 & La explicación breve de Emmanuel y el ejemplo de Calderón se entendieron. Coronel no intervino y no hubo preguntas. No registré detalles de las diapositivas. \\
+\hline
+D6 & Fuentes y créditos (10) & 4 & Se presentaron las fuentes correctamente; no anoté sus títulos ni autores. \\
+\hline
+\end{tabularx}
+
+\textbf{Nota sugerida:}
+\[
+\frac{10(2)+20(3)+15(3)+20(2)+25(2)+10(4)}{4}\times\frac{10}{100}
+=\frac{255}{40}=6{,}375\approx\boxed{6{,}4}
+\]
+\textbf{Fortaleza:} Los ejemplos de García y Emmanuel ayudaron a relacionar el teorema CAP con el PFC, en lugar de quedarse solamente en la teoría.
+
+\textbf{Mejora:} Organizar la participación de todos los integrantes dentro de los 12 minutos y agregar una prueba de partición de red que permita observar qué propiedad se prioriza.
+
+\textbf{Hoja de campo:} \texttt{hojas\_campo/CCEG.jpg}
+\clearpage
+
+\section{Equipo ESPZ --- WebSockets, TCP y UDP en JobFinder}
+
+\textbf{Fecha:} 03/12/2026 \quad \textbf{Inicio estimado:} 08:30 \quad \textbf{Fin estimado:} 09:00\\
+\textbf{Duración:} 30 min \quad \textbf{Tiempo asignado $T$:} 12 min
+
+\begin{tabularx}{\linewidth}{|C{0.9cm}|L{3.4cm}|C{1.1cm}|Y|}
+\hline
+\rowcolor{uteqBlue}\hdr{D} & \hdr{Dimensión (peso)} & \hdr{Nivel} & \hdr{Evidencia concreta observada} \\
+\hline
+D1 & Cumplimiento de la guía (10) & 3 & Se abordaron TCP, UDP y WebSockets, además de la arquitectura del PFC y la tolerancia a fallos. La exposición duró 18 minutos más de lo asignado. \\
+\hline
+D2 & Fundamentación conceptual (20) & 4 & España explicó las diferencias entre TCP y UDP y el uso de WebSockets. Paca trató heartbeat, aislamiento y backoff exponencial. Zambrano relacionó CAP con la disponibilidad de los nodos. \\
+\hline
+D3 & Desarrollo técnico y demostración (15) & 4 & España mostró una demo independiente del PFC con UDP y WebSockets. Jaramillo presentó la comunicación con Spring Boot, REST y WebSockets. Paca realizó una práctica de tolerancia a fallos en el PFC. \\
+\hline
+D4 & Análisis crítico y recomendación (20) & 3 & Jaramillo diferenció el uso de REST para funciones y WebSockets para mensajería. Zambrano explicó CAP considerando la persistencia y disponibilidad de los nodos. No registré una comparación con métricas. \\
+\hline
+D5 & Comunicación oral y visual (25) & 3 & Los cuatro integrantes explicaron aspectos distintos del proyecto, desde los protocolos hasta la tolerancia a fallos. No hubo preguntas ni se anotaron detalles visuales. \\
+\hline
+D6 & Fuentes y créditos (10) & 4 & Las fuentes fueron presentadas correctamente, aunque no registré referencias específicas. \\
+\hline
+\end{tabularx}
+
+\textbf{Nota sugerida:}
+\[
+\frac{10(3)+20(4)+15(4)+20(3)+25(3)+10(4)}{4}\times\frac{10}{100}
+=\frac{345}{40}=8{,}625\approx\boxed{8{,}6}
+\]
+\textbf{Fortaleza:} Me pareció útil que Jaramillo mostrara cómo se separa la mensajería de las demás funciones del PFC y que Paca llevara la tolerancia a fallos a una práctica del proyecto.
+
+\textbf{Mejora:} Incluir una comparación breve de TCP y UDP con resultados de latencia y pérdida de mensajes, y mostrar el tiempo de recuperación durante una prueba de fallo, ajustando la exposición a los 12 minutos.
+
+\textbf{Hoja de campo:} \texttt{hojas\_campo/ESPZ.jpg}
+\clearpage
+
+\section{Equipo MPSZ --- Mensajería Publish/Subscribe}
+
+\textbf{Fecha:} 03/12/2026 \quad \textbf{Inicio estimado:} 09:00 \quad \textbf{Fin estimado:} 09:30\\
+\textbf{Duración:} 30 min \quad \textbf{Tiempo asignado $T$:} 12 min
+
+\begin{tabularx}{\linewidth}{|C{0.9cm}|L{3.4cm}|C{1.1cm}|Y|}
+\hline
+\rowcolor{uteqBlue}\hdr{D} & \hdr{Dimensión (peso)} & \hdr{Nivel} & \hdr{Evidencia concreta observada} \\
+\hline
+D1 & Cumplimiento de la guía (10) & 3 & Se presentaron MQTT, JMS, AMQP y RabbitMQ, con ejemplos de mensajería vinculados al PFC. Se excedió en 18 minutos el tiempo asignado. \\
+\hline
+D2 & Fundamentación conceptual (20) & 4 & Zambrano y Manotoa explicaron el funcionamiento de MQTT y el broker. También se explicó JMS con su listener, y Silva desarrolló el funcionamiento de AMQP y RabbitMQ. \\
+\hline
+D3 & Desarrollo técnico y demostración (15) & 4 & Zambrano realizó pruebas MQTT en el PFC con respuestas personalizadas y el broker funcionando. Manotoa usó MQTTX para simular nodos separados. Se mostró JmsTemplate y un listener, además de pruebas básicas con RabbitMQ. \\
+\hline
+D4 & Análisis crítico y recomendación (20) & 2 & Se mostraron distintas alternativas de mensajería y su integración en el proyecto, pero no quedó registrada una comparación entre ellas ni los criterios para elegir una según el caso. \\
+\hline
+D5 & Comunicación oral y visual (25) & 3 & Las explicaciones se acompañaron con pruebas del broker, una simulación en MQTTX y ejemplos de integración. No hubo preguntas. No anoté detalles de las diapositivas. \\
+\hline
+D6 & Fuentes y créditos (10) & 4 & El equipo presentó las fuentes correctamente; sus datos bibliográficos no quedaron anotados. \\
+\hline
+\end{tabularx}
+
+\textbf{Nota sugerida:}
+\[
+\frac{10(3)+20(4)+15(4)+20(2)+25(3)+10(4)}{4}\times\frac{10}{100}
+=\frac{325}{40}=8{,}125\approx\boxed{8{,}1}
+\]
+\textbf{Fortaleza:} La simulación de nodos separados en MQTTX y las pruebas del broker en el PFC permitieron ver cómo se intercambian mensajes en lugar de limitarse a explicar los protocolos.
+
+\textbf{Mejora:} Usar un mismo caso de mensajería para comparar MQTT con AMQP/RabbitMQ y explicar el papel de JMS como API. A partir de los resultados, justificar cuál conviene al PFC y resumirlo dentro del tiempo asignado.
+
+\textbf{Hoja de campo:} \texttt{hojas\_campo/MPSZ.jpg}
+\clearpage
+
+\section*{Declaración de uso de inteligencia artificial}
+
+Se utilizó ChatGPT (GPT-6.2) como herramienta de apoyo para organizar las anotaciones de en formato LaTeX y calcular las notas sugeridas. No se añadieron referencias bibliográficas ni preguntas que no estuvieran registradas.
+
+\end{document}
