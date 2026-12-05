@@ -34,9 +34,3 @@ pdflatex -interaction=nonstopmode -halt-on-error entrega_sga.tex
 ```
 
 Los resultados son `informe.pdf` y `entrega_sga.pdf`. No se requiere copiar las fotografías al documento: se referencian por su ruta relativa y deben conservarse en `hojas_campo/`.
-
-## Entrega
-
-- Repositorio público: subir los dos `.tex`, los dos `.pdf`, este `README.md` y `hojas_campo/` con las tres fotos.
-- SGA: subir **solo `entrega_sga.pdf`**, no el informe de varias páginas.
-- La compilación correcta no certifica el cumplimiento de la rúbrica. Antes de entregar, el evaluador debe revisar personalmente las evidencias, los niveles y los datos de identificación, y confirmar que no falta ningún equipo observado.
